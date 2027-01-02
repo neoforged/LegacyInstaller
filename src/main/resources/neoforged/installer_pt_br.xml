@@ -12,9 +12,9 @@
     <entry key="installer.action.install.client.finished.withoutlibs">O perfil de cliente %s para a versão %s foi instalado no launcher</entry>
     <entry key="installer.action.install.client.finished.withlibs">O perfil de cliente %s para a versão %s foi instalado no launcher. Bibliotecas baixadas: %d</entry>
     <entry key="installer.action.install.server.name">Instalar servidor</entry>
-    <entry key="installer.action.install.server.tooltip">Cria uma nova instalação de servidor modificado</entry>
+    <entry key="installer.action.install.server.tooltip">Instala um novo servidor modificado</entry>
     <entry key="installer.action.install.server.finished.withoutlibs">O servidor de Minecraft foi baixado e a versão %s foi instalada</entry>
-    <entry key="installer.action.install.server.finished.withlibs">O servidor de Minecraft foi baixado junto com %d biblioteca(s) e a versão %s foi instalada</entry>
+    <entry key="installer.action.install.server.finished.withlibs">O servidor de Minecraft foi baixado e a versão %2$s foi instalada. Bibliotecas baixadas: %1$d</entry>
     <entry key="installer.action.install.server.starterjar">Arquivo JAR para iniciar o servidor</entry>
     <entry key="installer.action.install.server.starterjar.tooltip">Gera o arquivo executável server.jar como alternativa aos scripts de inicialização do servidor</entry>
     <entry key="installer.action.install.fat.name">Criar instalador personalizado</entry>
@@ -31,14 +31,14 @@
     <entry key="installer.target.error.directory.notempty">Já existem arquivos no diretório de destino</entry>
     <entry key="installer.target.error.directory.doesntexist.critical">O diretório especificado não existe</entry>
     <entry key="installer.target.error.directory.doesntexist.create">O diretório especificado não existe&lt;br&gt;Ele será criado</entry>
-    <entry key="installer.target.error.missingprofile">O diretório não contém um perfil do launcher. Abra o launcher do Minecraft primeiro</entry>
+    <entry key="installer.target.error.missingprofile">O diretório não contém o arquivo de perfis. Abra o launcher do Minecraft primeiro</entry>
     <entry key="installer.fat.includemc">Incluir arquivos JAR do Minecraft</entry>
-    <entry key="installer.fat.includemc.tooltip">&lt;html&gt;Inclui os arquivos JAR do Minecraft. &lt;br&gt; O arquivo JAR gerado conterá os arquivos do servidor e do cliente do Minecraft, ambos licenciados com todos os direitos reservados. &lt;br&gt; &lt;b&gt; É ilegal redistribuir o instalador personalizado.&lt;/b&gt;&lt;/html&gt;</entry>
-    <entry key="installer.fat.includemc.warning">O arquivo JAR gerado conterá os arquivos do servidor e do cliente do Minecraft, ambos licenciados com todos os direitos reservados. É ilegal redistribuir o instalador personalizado.</entry>
+    <entry key="installer.fat.includemc.tooltip">&lt;html&gt;Inclui no instalador os arquivos JAR do servidor e do cliente do Minecraft. &lt;br&gt; Todos os direitos sobre esses arquivos estão reservados. &lt;br&gt; &lt;b&gt; É ilegal redistribuir o instalador personalizado.&lt;/b&gt;&lt;/html&gt;</entry>
+    <entry key="installer.fat.includemc.warning">O instalador incluirá os arquivos JAR do servidor e do cliente do Minecraft. Todos os direitos sobre esses arquivos estão reservados. É ilegal redistribuir o instalador personalizado.</entry>
     <entry key="installer.fat.includemclibs">Incluir bibliotecas do Minecraft</entry>
     <entry key="installer.fat.includemclibs.tooltip">Inclui as bibliotecas usadas pelo Minecraft</entry>
     <entry key="installer.fat.includeinstallerlibs">Incluir bibliotecas do instalador</entry>
     <entry key="installer.fat.includeinstallerlibs.tooltip">Inclui as bibliotecas usadas pelo instalador</entry>
-    <entry key="installer.fat.offline">Instalador offline</entry>
-    <entry key="installer.fat.offline.tooltip">&lt;html&gt;Cria um instalador que pode ser executado sem conexão com a internet.&lt;br&gt; O instalador offline incluirá os arquivos JAR do servidor e do cliente do Minecraft, ambos licenciados com todos os direitos reservados. &lt;br&gt; &lt;b&gt; É ilegal redistribuir o instalador offline.&lt;/b&gt;&lt;/html&gt;</entry>
+    <entry key="installer.fat.offline">Criar instalador offline</entry>
+    <entry key="installer.fat.offline.tooltip">&lt;html&gt;Cria um instalador que funciona sem conexão com a internet e inclui os arquivos JAR do servidor e do cliente do Minecraft.&lt;br&gt; Todos os direitos sobre esses arquivos estão reservados. &lt;br&gt; &lt;b&gt; É ilegal redistribuir o instalador offline.&lt;/b&gt;&lt;/html&gt;</entry>
 </properties>
